@@ -14,5 +14,5 @@
 > * Scene view er hvað maður sér þegar maður er að búa til leikin og hvernig lútur allt ú
 > * Game view er hvað spillarin sér þegar leikurin er byrjaður eða prufa hann
 > * Project er alveg byrjunar grunnurin af öllum unity leikjum sem heldur utan um öll assets og geymir library utan um allt
-* > Hierarchy sínir öll game objects í sceneinu
-* > Inspectorin er það sem maður bætir components við game objects og getur breytt flest sem getur hugsað um sá object
+> * Hierarchy sínir öll game objects í sceneinu
+> * Inspectorin er það sem maður bætir components við game objects og getur breytt flest sem getur hugsað um sá object
